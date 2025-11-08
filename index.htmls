@@ -1,0 +1,12 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Test Chatbot HubSpot</title>
+</head>
+<body>
+  <h1>Bienvenue sur mon test HubSpot Chatbot</h1>
+  <p>Si tu vois cette page, ton site GitHub Pages fonctionne 🎉</p>
+</body>
+</html>
